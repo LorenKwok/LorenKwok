@@ -2,6 +2,9 @@
 
 Intelligence analyst moving into cybersecurity, based in Vancouver, BC.
 
+[![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=flat)](https://www.credly.com/badges/c3bdd675-3b45-42e3-9037-d15840069f60/public_url)
+[![Google Cybersecurity Certificate](https://img.shields.io/badge/Google-Cybersecurity_Certificate-4285F4?style=flat)](https://www.credly.com/badges/40cf733d-3230-4261-9b86-20867ebabf6b/public_url)
+
 **Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/loren-kwok/).**
 
 ## Education ##
@@ -15,8 +18,8 @@ Intelligence analyst moving into cybersecurity, based in Vancouver, BC.
 Wazuh, Wireshark, pfSense, Active Directory, Open vSwitch, VirtualBox, Splunk (basics)
 
 ## Certifications ##
-- **CompTIA Security+**
-- **Google Cybersecurity Certificate**
+- **[CompTIA Security+](https://www.credly.com/badges/c3bdd675-3b45-42e3-9037-d15840069f60/public_url)**
+- **[Google Cybersecurity Certificate](https://www.credly.com/badges/40cf733d-3230-4261-9b86-20867ebabf6b/public_url)** ([labs](https://github.com/LorenKwok/Google-Cybersecurity-Certificate-Labs))
 
 ## Currently working on ##
 CCNA, Python for security automation, and cyber threat intelligence reporting
