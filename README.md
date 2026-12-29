@@ -1,6 +1,6 @@
 ## Introduction ##
 
-Hello, my name is Loren Kwok. I am a security and intelligence professional based in Vancouver, BC with research interests in geopolitics, cybersecurity, political risk, and counter-terrorism. Here on GitHub, I document my journey in self-learning cybersecurity as well as programming and information technology.
+Intelligence analyst moving into cybersecurity, based in Vancouver, BC.
 
 **Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/loren-kwok/).**
 
@@ -11,11 +11,11 @@ Hello, my name is Loren Kwok. I am a security and intelligence professional base
 
 -  **Bachelor of Arts  with major in Criminology, minor in Sociology and certificate in Police Studies, from Simon Fraser University**
 
+## Tools ##
+Wazuh, Wireshark, pfSense, Active Directory, Open vSwitch, VirtualBox, Splunk (basics)
+
 ## Certifications ##
 - **CompTIA Security+**
 
-## Goals ##
-- Working towards CCNA
-- Learn MITRE ATT&CK concepts and do Cyber Threat Intelligence projects
-- Learn Python for security automation
-- Learn Splunk for SIEM familiarity and complete Battle of the SOC datasets
+## Currently working on ##
+CCNA, Python for security automation, and cyber threat intelligence reporting
