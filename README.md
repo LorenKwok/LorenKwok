@@ -16,6 +16,7 @@ Wazuh, Wireshark, pfSense, Active Directory, Open vSwitch, VirtualBox, Splunk (b
 
 ## Certifications ##
 - **CompTIA Security+**
+- **Google Cybersecurity Certificate**
 
 ## Currently working on ##
 CCNA, Python for security automation, and cyber threat intelligence reporting
